@@ -10,7 +10,7 @@ function Hero() {
   return (
     <div className=" flex items-center min-h-screen justify-center">
       <div className="container mx-auto px-6 py-6 ">
-       <div className="flex flex-col lg:flex-row rounded-2xl shadow-2xl overflow-hidden"> 
+       <div className="flex flex-col lg:flex-row  overflow-hidden"> 
           {/*left side*/}
           <div className="w-full lg:w-1/2 p-12">
             <div className="flex flex-col">
